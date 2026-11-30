@@ -1,5 +1,5 @@
 # EDL: bad_ips_world  (type: ip)
-# Generated: 2026-11-30 23:07:27 UTC  by Stratacoli 2.67.0
+# Generated: 2026-11-30 23:37:39 UTC  by Stratacoli 2.67.0
 # Entries: 13423
 # src:<id> tags are app-internal provenance refs — they map to the feeding source inside the app only
 #
@@ -675,31 +675,31 @@
 216.26.227.233/32 # United States — AS200373 Drei-K-Tech-GmbH — 8 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 45.3.35.223/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 93.152.212.195/32 # Germany — AS207043 DEDIK-IO — 1,106 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-23.234.117.149/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.117.236/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-68.235.46.123/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-169.150.211.207/32 # Germany — AS212238 CDNEXT — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-169.150.201.51/32 # Germany — AS212238 CDNEXT — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-135.136.22.125/32 # United Kingdom — AS9009 M247 — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-135.136.19.243/32 # Germany — AS9009 M247 — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-68.235.46.131/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.99.39/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-155.2.191.178/32 # United States — AS136557 HOST-AS-AP — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-146.70.132.93/32 # United Kingdom — AS9009 M247 — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.102.161/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-169.150.211.201/32 # Germany — AS212238 CDNEXT — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.79.62/32 # United States — AS11878 TZULO — 18 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.92.51/32 # United States — AS11878 TZULO — 18 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-185.184.222.151/32 # The Netherlands — AS43357 OWL — 18 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.73.210/32 # United States — AS11878 TZULO — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.107.187/32 # United States — AS11878 TZULO — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-146.70.119.117/32 # United Kingdom — AS9009 M247 — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.113.78/32 # United States — AS11878 TZULO — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-176.119.150.180/32 # Germany — AS43357 OWL — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.74.167/32 # United States — AS11878 TZULO — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.119.116/32 # United States — AS11878 TZULO — 30 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.91.158/32 # United States — AS11878 TZULO — 30 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-185.195.232.154/32 # United Kingdom — AS39351 ESAB-AS — 42 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.117.149/32 # United States — AS11878 TZULO — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.117.236/32 # United States — AS11878 TZULO — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+68.235.46.123/32 # United States — AS11878 TZULO — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+169.150.211.207/32 # Germany — AS212238 CDNEXT — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+169.150.201.51/32 # Germany — AS212238 CDNEXT — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+135.136.22.125/32 # United Kingdom — AS9009 M247 — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+135.136.19.243/32 # Germany — AS9009 M247 — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+68.235.46.131/32 # United States — AS11878 TZULO — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.99.39/32 # United States — AS11878 TZULO — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+155.2.191.178/32 # United States — AS136557 HOST-AS-AP — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+146.70.132.93/32 # United Kingdom — AS9009 M247 — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.102.161/32 # United States — AS11878 TZULO — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+169.150.211.201/32 # Germany — AS212238 CDNEXT — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.79.62/32 # United States — AS11878 TZULO — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.92.51/32 # United States — AS11878 TZULO — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+185.184.222.151/32 # The Netherlands — AS43357 OWL — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.73.210/32 # United States — AS11878 TZULO — 32 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.107.187/32 # United States — AS11878 TZULO — 32 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+146.70.119.117/32 # United Kingdom — AS9009 M247 — 32 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.113.78/32 # United States — AS11878 TZULO — 32 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+176.119.150.180/32 # Germany — AS43357 OWL — 32 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.74.167/32 # United States — AS11878 TZULO — 32 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.119.116/32 # United States — AS11878 TZULO — 40 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.91.158/32 # United States — AS11878 TZULO — 40 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+185.195.232.154/32 # United Kingdom — AS39351 ESAB-AS — 56 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 104.207.35.173/32 # United States — AS200373 Drei-K-Tech-GmbH — 3 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 209.50.162.99/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 216.26.226.254/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
@@ -926,7 +926,7 @@
 93.152.215.208/32 # Cambodia — AS135375 TCC-AS-AP — 564 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 93.152.215.198/32 # Cambodia — AS135375 TCC-AS-AP — 546 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 93.152.215.205/32 # Cambodia — AS135375 TCC-AS-AP — 562 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-23.234.73.52/32 # United States — AS11878 TZULO — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.73.52/32 # United States — AS11878 TZULO — 20 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 45.3.49.170/32 # United States — AS200373 Drei-K-Tech-GmbH — 3 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 65.111.12.8/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 104.207.39.104/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
@@ -1681,7 +1681,7 @@
 104.167.19.102/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:997102ef-1be1-449b-98be-b4f8acba8496
 216.26.228.179/32 # United States — AS200373 Drei-K-Tech-GmbH — 16 hits — src:997102ef-1be1-449b-98be-b4f8acba8496
 65.111.6.24/32 # United States — AS200373 Drei-K-Tech-GmbH — 6 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
-167.17.32.224/32 # United Arab Emirates — AS198566 MAMUTRAHAL — 63 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
+167.17.32.224/32 # United Arab Emirates — AS198566 MAMUTRAHAL — 66 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
 45.3.50.33/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
 209.50.173.149/32 # United States — AS200373 Drei-K-Tech-GmbH — 16 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
 104.207.33.229/32 # United States — AS200373 Drei-K-Tech-GmbH — 16 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
