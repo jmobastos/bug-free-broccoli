@@ -1,5 +1,5 @@
 # EDL: bad_ips_world  (type: ip)
-# Generated: 2026-12-01 18:48:33 UTC  by Stratacoli 2.67.0
+# Generated: 2026-12-01 19:19:02 UTC  by Stratacoli 2.67.0
 # Entries: 13424
 # src:<id> tags are app-internal provenance refs — they map to the feeding source inside the app only
 #
