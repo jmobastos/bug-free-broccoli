@@ -1,8 +1,9 @@
 # EDL: bad_ips_world  (type: ip)
-# Generated: 2026-12-03 09:09:12 UTC  by Stratacoli 2.67.0
-# Entries: 13572
+# Generated: 2026-12-03 09:39:31 UTC  by Stratacoli 2.67.0
+# Entries: 13573
 # src:<id> tags are app-internal provenance refs — they map to the feeding source inside the app only
 #
+23.94.145.185/32 # United States — AS207043 DEDIK-IO — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
 147.90.219.119/32 # United States — AS210558 services-1337-gmbh — 6 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 147.90.219.129/32 # United States — AS210558 services-1337-gmbh — 9 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 147.90.219.123/32 # United States — AS210558 services-1337-gmbh — 9 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
