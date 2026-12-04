@@ -1,5 +1,5 @@
 # EDL: bad_ips_world  (type: ip)
-# Generated: 2026-12-04 12:24:42 UTC  by Stratacoli 2.67.0
+# Generated: 2026-12-04 12:54:56 UTC  by Stratacoli 2.67.0
 # Entries: 13692
 # src:<id> tags are app-internal provenance refs — they map to the feeding source inside the app only
 #
@@ -123,26 +123,26 @@
 173.249.254.204/32 # United States — AS11878 TZULO — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.234.119.55/32 # United States — AS11878 TZULO — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.94.145.185/32 # United States — AS207043 DEDIK-IO — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
-147.90.219.119/32 # United States — AS210558 services-1337-gmbh — 421 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-147.90.219.129/32 # United States — AS210558 services-1337-gmbh — 394 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-147.90.219.123/32 # United States — AS210558 services-1337-gmbh — 409 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-147.90.219.116/32 # United States — AS210558 services-1337-gmbh — 414 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-147.90.219.128/32 # United States — AS210558 services-1337-gmbh — 432 hits — src:aad98d6c-0934-49fb-a54d-35092dd5a707
-147.90.219.130/32 # United States — AS210558 services-1337-gmbh — 485 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
-147.90.219.132/32 # United States — AS210558 services-1337-gmbh — 422 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
-147.90.219.121/32 # United States — AS210558 services-1337-gmbh — 466 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
-147.90.219.131/32 # United States — AS210558 services-1337-gmbh — 508 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.117/32 # United States — AS210558 services-1337-gmbh — 486 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.118/32 # United States — AS210558 services-1337-gmbh — 504 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.126/32 # United States — AS210558 services-1337-gmbh — 485 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.124/32 # United States — AS210558 services-1337-gmbh — 458 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.113/32 # United States — AS210558 services-1337-gmbh — 460 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.122/32 # United States — AS210558 services-1337-gmbh — 488 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.120/32 # United States — AS210558 services-1337-gmbh — 445 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.115/32 # United States — AS210558 services-1337-gmbh — 476 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.114/32 # United States — AS210558 services-1337-gmbh — 417 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.125/32 # United States — AS210558 services-1337-gmbh — 535 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-147.90.219.127/32 # United States — AS210558 services-1337-gmbh — 928 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+147.90.219.119/32 # United States — AS210558 services-1337-gmbh — 430 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+147.90.219.129/32 # United States — AS210558 services-1337-gmbh — 404 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+147.90.219.123/32 # United States — AS210558 services-1337-gmbh — 418 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+147.90.219.116/32 # United States — AS210558 services-1337-gmbh — 423 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+147.90.219.128/32 # United States — AS210558 services-1337-gmbh — 442 hits — src:aad98d6c-0934-49fb-a54d-35092dd5a707
+147.90.219.130/32 # United States — AS210558 services-1337-gmbh — 495 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
+147.90.219.132/32 # United States — AS210558 services-1337-gmbh — 432 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
+147.90.219.121/32 # United States — AS210558 services-1337-gmbh — 476 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
+147.90.219.131/32 # United States — AS210558 services-1337-gmbh — 519 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.117/32 # United States — AS210558 services-1337-gmbh — 497 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.118/32 # United States — AS210558 services-1337-gmbh — 515 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.126/32 # United States — AS210558 services-1337-gmbh — 495 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.124/32 # United States — AS210558 services-1337-gmbh — 468 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.113/32 # United States — AS210558 services-1337-gmbh — 470 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.122/32 # United States — AS210558 services-1337-gmbh — 499 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.120/32 # United States — AS210558 services-1337-gmbh — 454 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.115/32 # United States — AS210558 services-1337-gmbh — 486 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.114/32 # United States — AS210558 services-1337-gmbh — 427 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.125/32 # United States — AS210558 services-1337-gmbh — 546 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+147.90.219.127/32 # United States — AS210558 services-1337-gmbh — 948 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 200.203.2.190/32 # United States — AS213541 ws-telecom-sdn — 18 hits — src:b1733639-7dbb-4311-98e7-f74e54bb3a73
 200.203.2.63/32 # United States — AS213541 ws-telecom-sdn — 18 hits — src:b1733639-7dbb-4311-98e7-f74e54bb3a73
 178.171.7.62/32 # United States — AS213541 ws-telecom-sdn — 18 hits — src:b1733639-7dbb-4311-98e7-f74e54bb3a73
@@ -451,25 +451,25 @@
 216.26.228.70/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:f3faaf6b-2eed-483f-bba5-851944b3e24c
 65.111.1.186/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:f3faaf6b-2eed-483f-bba5-851944b3e24c
 216.26.234.139/32 # United States — AS200373 Drei-K-Tech-GmbH — 108 hits — src:f3faaf6b-2eed-483f-bba5-851944b3e24c
-209.50.172.57/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-104.207.34.30/32 # United States — AS200373 Drei-K-Tech-GmbH — 69 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-65.111.8.17/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-65.111.4.18/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-209.50.174.214/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-216.26.231.193/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-45.3.48.74/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-104.207.43.86/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-104.207.44.219/32 # United States — AS200373 Drei-K-Tech-GmbH — 144 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-65.111.14.36/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-45.3.35.240/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-216.26.228.97/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-45.3.34.227/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-193.56.28.11/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-216.26.237.7/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-104.207.40.162/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-216.26.225.73/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-65.111.5.111/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-209.50.172.203/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+209.50.172.57/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+104.207.34.30/32 # United States — AS200373 Drei-K-Tech-GmbH — 72 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+65.111.8.17/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+65.111.4.18/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+209.50.174.214/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+216.26.231.193/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+45.3.48.74/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+104.207.43.86/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+104.207.44.219/32 # United States — AS200373 Drei-K-Tech-GmbH — 148 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+65.111.14.36/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+45.3.35.240/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+216.26.228.97/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+45.3.34.227/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+193.56.28.11/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+216.26.237.7/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+104.207.40.162/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+216.26.225.73/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+65.111.5.111/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+209.50.172.203/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 104.207.40.113/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 104.207.45.31/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 216.26.237.94/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
@@ -492,7 +492,7 @@
 216.26.234.100/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 209.50.167.105/32 # United States — AS200373 Drei-K-Tech-GmbH — 52 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 45.3.37.93/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-45.3.50.142/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+45.3.50.142/32 # United States — AS200373 Drei-K-Tech-GmbH — 80 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 104.207.33.180/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 45.3.38.17/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 104.207.33.62/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
@@ -713,20 +713,20 @@
 216.26.236.86/32 # United States — AS200373 Drei-K-Tech-GmbH — 56 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 209.50.161.104/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 209.50.164.33/32 # United States — AS200373 Drei-K-Tech-GmbH — 56 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-45.3.51.147/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-209.50.170.59/32 # United States — AS200373 Drei-K-Tech-GmbH — 80 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-216.26.225.235/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-216.26.225.151/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+45.3.51.147/32 # United States — AS200373 Drei-K-Tech-GmbH — 80 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+209.50.170.59/32 # United States — AS200373 Drei-K-Tech-GmbH — 84 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+216.26.225.235/32 # United States — AS200373 Drei-K-Tech-GmbH — 80 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+216.26.225.151/32 # United States — AS200373 Drei-K-Tech-GmbH — 80 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 45.3.51.83/32 # United States — AS200373 Drei-K-Tech-GmbH — 56 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 104.207.35.245/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 45.3.33.221/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 45.3.34.160/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-216.26.226.58/32 # United States — AS200373 Drei-K-Tech-GmbH — 128 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-65.111.10.63/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+216.26.226.58/32 # United States — AS200373 Drei-K-Tech-GmbH — 132 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+65.111.10.63/32 # United States — AS200373 Drei-K-Tech-GmbH — 80 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 216.26.231.79/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 216.26.225.249/32 # United States — AS200373 Drei-K-Tech-GmbH — 56 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 65.111.15.237/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-65.111.14.162/32 # United States — AS200373 Drei-K-Tech-GmbH — 76 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+65.111.14.162/32 # United States — AS200373 Drei-K-Tech-GmbH — 80 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 104.207.47.154/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 216.26.225.125/32 # United States — AS200373 Drei-K-Tech-GmbH — 6 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 104.207.46.254/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
@@ -943,32 +943,32 @@
 65.111.1.60/32 # United States — AS200373 Drei-K-Tech-GmbH — 8 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 216.26.227.233/32 # United States — AS200373 Drei-K-Tech-GmbH — 8 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 45.3.35.223/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-93.152.212.195/32 # Germany — AS207043 DEDIK-IO — 4,712 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-23.234.117.149/32 # United States — AS11878 TZULO — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.117.236/32 # United States — AS11878 TZULO — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-68.235.46.123/32 # United States — AS11878 TZULO — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-169.150.211.207/32 # Germany — AS212238 CDNEXT — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-169.150.201.51/32 # Germany — AS212238 CDNEXT — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-135.136.22.125/32 # United Kingdom — AS9009 M247 — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-135.136.19.243/32 # Germany — AS9009 M247 — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-68.235.46.131/32 # United States — AS11878 TZULO — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.99.39/32 # United States — AS11878 TZULO — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-155.2.191.178/32 # United States — AS136557 HOST-AS-AP — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-146.70.132.93/32 # United Kingdom — AS9009 M247 — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.102.161/32 # United States — AS11878 TZULO — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-169.150.211.201/32 # Germany — AS212238 CDNEXT — 80 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.79.62/32 # United States — AS11878 TZULO — 120 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.92.51/32 # United States — AS11878 TZULO — 120 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-185.184.222.151/32 # The Netherlands — AS43357 OWL — 120 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.73.210/32 # United States — AS11878 TZULO — 160 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.107.187/32 # United States — AS11878 TZULO — 160 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-146.70.119.117/32 # United Kingdom — AS9009 M247 — 160 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.113.78/32 # United States — AS11878 TZULO — 160 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-176.119.150.180/32 # Germany — AS43357 OWL — 160 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.74.167/32 # United States — AS11878 TZULO — 160 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.119.116/32 # United States — AS11878 TZULO — 200 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.91.158/32 # United States — AS11878 TZULO — 200 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-185.195.232.154/32 # United Kingdom — AS39351 ESAB-AS — 280 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+93.152.212.195/32 # Germany — AS207043 DEDIK-IO — 4,716 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+23.234.117.149/32 # United States — AS11878 TZULO — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.117.236/32 # United States — AS11878 TZULO — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+68.235.46.123/32 # United States — AS11878 TZULO — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+169.150.211.207/32 # Germany — AS212238 CDNEXT — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+169.150.201.51/32 # Germany — AS212238 CDNEXT — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+135.136.22.125/32 # United Kingdom — AS9009 M247 — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+135.136.19.243/32 # Germany — AS9009 M247 — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+68.235.46.131/32 # United States — AS11878 TZULO — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.99.39/32 # United States — AS11878 TZULO — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+155.2.191.178/32 # United States — AS136557 HOST-AS-AP — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+146.70.132.93/32 # United Kingdom — AS9009 M247 — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.102.161/32 # United States — AS11878 TZULO — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+169.150.211.201/32 # Germany — AS212238 CDNEXT — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.79.62/32 # United States — AS11878 TZULO — 126 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.92.51/32 # United States — AS11878 TZULO — 126 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+185.184.222.151/32 # The Netherlands — AS43357 OWL — 126 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.73.210/32 # United States — AS11878 TZULO — 168 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.107.187/32 # United States — AS11878 TZULO — 168 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+146.70.119.117/32 # United Kingdom — AS9009 M247 — 168 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.113.78/32 # United States — AS11878 TZULO — 168 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+176.119.150.180/32 # Germany — AS43357 OWL — 168 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.74.167/32 # United States — AS11878 TZULO — 168 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.119.116/32 # United States — AS11878 TZULO — 210 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.91.158/32 # United States — AS11878 TZULO — 210 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+185.195.232.154/32 # United Kingdom — AS39351 ESAB-AS — 294 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 104.207.35.173/32 # United States — AS200373 Drei-K-Tech-GmbH — 3 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 209.50.162.99/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 216.26.226.254/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
@@ -1195,7 +1195,7 @@
 93.152.215.208/32 # Cambodia — AS135375 TCC-AS-AP — 564 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 93.152.215.198/32 # Cambodia — AS135375 TCC-AS-AP — 546 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 93.152.215.205/32 # Cambodia — AS135375 TCC-AS-AP — 562 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-23.234.73.52/32 # United States — AS11878 TZULO — 84 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.73.52/32 # United States — AS11878 TZULO — 88 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 45.3.49.170/32 # United States — AS200373 Drei-K-Tech-GmbH — 3 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 65.111.12.8/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 104.207.39.104/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
@@ -1950,7 +1950,7 @@
 104.167.19.102/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:997102ef-1be1-449b-98be-b4f8acba8496
 216.26.228.179/32 # United States — AS200373 Drei-K-Tech-GmbH — 16 hits — src:997102ef-1be1-449b-98be-b4f8acba8496
 65.111.6.24/32 # United States — AS200373 Drei-K-Tech-GmbH — 6 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
-167.17.32.224/32 # The Netherlands — AS211019 servers-guru — 114 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
+167.17.32.224/32 # The Netherlands — AS211019 servers-guru — 117 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
 45.3.50.33/32 # United States — AS200373 Drei-K-Tech-GmbH — 4 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
 209.50.173.149/32 # United States — AS200373 Drei-K-Tech-GmbH — 16 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
 104.207.33.229/32 # United States — AS200373 Drei-K-Tech-GmbH — 16 hits — src:6b84d3e4-309c-4bda-991a-e25920c302fe
