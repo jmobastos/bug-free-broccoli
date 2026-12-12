@@ -1,5 +1,5 @@
 # EDL: bad_ips_world  (type: ip)
-# Generated: 2026-12-12 17:10:31 UTC  by Stratacoli 2.67.0
+# Generated: 2026-12-12 17:40:43 UTC  by Stratacoli 2.67.0
 # Entries: 14988
 # src:<id> tags are app-internal provenance refs — they map to the feeding source inside the app only
 #
@@ -52,7 +52,7 @@
 23.234.99.51/32 # United States — AS11878 TZULO — 56 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.234.115.122/32 # United States — AS11878 TZULO — 60 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.234.92.243/32 # United States — AS11878 TZULO — 64 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
-23.165.232.144/32 # United States — AS1030 DOMAIN — 8 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+23.165.232.144/32 # United States — AS1030 DOMAIN — 12 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 135.136.39.38/32 # Switzerland — AS9009 M247 — 3 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 213.55.229.141/32 # Switzerland — AS15796 SALT-CH — 3 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 62.35.188.84/32 # France — AS5410 BOUYGTEL-ISP — 3 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
@@ -151,7 +151,7 @@
 23.144.160.176/32 # United States — AS32727 SB — 8 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 169.150.196.17/32 # The Netherlands — AS212238 CDNEXT — 8 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 135.136.22.71/32 # United Kingdom — AS9009 M247 — 10 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
-135.136.101.39/32 # United States — AS9009 M247 — 18 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+135.136.101.39/32 # United States — AS9009 M247 — 21 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 208.86.27.44/32 # United States — AS33368 FXISP — 21 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 186.65.114.15/32 # United States — AS263740 Corporacion Laceibanetsociety — 28 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 51.255.199.18/32 # France — AS16276 OVH — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
@@ -174,20 +174,20 @@
 96.62.217.6/32 # United States — AS62164 HEYMMAN-2 — 42 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 96.62.217.67/32 # United States — AS62164 HEYMMAN-2 — 84 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 95.164.110.188/32 # United States — AS53856 NJIX — 124 hits — src:997102ef-1be1-449b-98be-b4f8acba8496
-173.249.253.202/32 # United States — AS11878 TZULO — 68 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+173.249.253.202/32 # United States — AS11878 TZULO — 73 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 95.164.111.222/32 # United States — AS53856 NJIX — 146 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 186.65.114.43/32 # United States — AS263740 Corporacion Laceibanetsociety — 165 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 186.65.115.66/32 # United States — AS263740 Corporacion Laceibanetsociety — 133 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-89.39.66.246/32 # Saint Kitts and Nevis — AS218810 DATASPACE-ASN — 1,154 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+89.39.66.246/32 # Saint Kitts and Nevis — AS218810 DATASPACE-ASN — 1,175 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 186.65.115.142/32 # United States — AS263740 Corporacion Laceibanetsociety — 104 hits — src:997102ef-1be1-449b-98be-b4f8acba8496
-41.218.84.136/32 # Zambia — AS33763 Paratus — 48 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-116.203.108.52/32 # Germany — AS24940 HETZNER-AS — 48 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-31.208.21.85/32 # Sweden — AS29518 BREDBAND2 — 48 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-186.22.240.162/32 # Argentina — AS27747 Telecentro S.A. — 48 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-69.116.207.110/32 # United States — AS6128 CABLE-NET-1 — 48 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-72.215.46.167/32 # United States — AS22773 ASN-CXA-ALL-CCI-22773-RDC — 48 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+41.218.84.136/32 # Zambia — AS33763 Paratus — 51 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+116.203.108.52/32 # Germany — AS24940 HETZNER-AS — 51 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+31.208.21.85/32 # Sweden — AS29518 BREDBAND2 — 51 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+186.22.240.162/32 # Argentina — AS27747 Telecentro S.A. — 51 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+69.116.207.110/32 # United States — AS6128 CABLE-NET-1 — 51 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+72.215.46.167/32 # United States — AS22773 ASN-CXA-ALL-CCI-22773-RDC — 51 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 109.238.140.87/32 # Sweden — AS50821 ASHPDC — 51 hits — src:49fe5de8-37c1-4a80-b8f7-15e793aea738
-94.26.0.20/32 # Germany — AS135388 RPL-HK — 29,542 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+94.26.0.20/32 # Germany — AS135388 RPL-HK — 30,100 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 178.171.5.231/32 # United States — AS213541 ws-telecom-sdn — 84 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 200.203.1.45/32 # United States — AS213541 ws-telecom-sdn — 63 hits — src:b1733639-7dbb-4311-98e7-f74e54bb3a73
 200.203.6.185/32 # United States — AS213541 ws-telecom-sdn — 69 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
@@ -532,8 +532,8 @@
 200.203.3.203/32 # United States — AS213541 ws-telecom-sdn — 4 hits — src:b1733639-7dbb-4311-98e7-f74e54bb3a73
 23.162.40.153/32 # United States — AS400882 AS-CYBER-DATA — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 130.12.183.223/32 # United States — AS197769 VPSDEDICATED-AS — 33 hits — src:49fe5de8-37c1-4a80-b8f7-15e793aea738
-130.12.183.224/32 # United States — AS197769 VPSDEDICATED-AS — 16,422 hits — src:49fe5de8-37c1-4a80-b8f7-15e793aea738
-130.12.183.225/32 # United States — AS197769 VPSDEDICATED-AS — 13,037 hits — src:49fe5de8-37c1-4a80-b8f7-15e793aea738
+130.12.183.224/32 # United States — AS197769 VPSDEDICATED-AS — 16,539 hits — src:49fe5de8-37c1-4a80-b8f7-15e793aea738
+130.12.183.225/32 # United States — AS197769 VPSDEDICATED-AS — 13,102 hits — src:49fe5de8-37c1-4a80-b8f7-15e793aea738
 200.203.6.226/32 # United States — AS213541 ws-telecom-sdn — 21 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 138.59.204.195/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 21 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 138.59.205.86/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 15 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
@@ -748,11 +748,11 @@
 138.59.205.215/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 48 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 181.177.85.197/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 120 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 138.59.207.196/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 110 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-93.88.206.17/32 # Poland — AS202831 PACKETLOSS — 3,825 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-31.77.104.196/32 # Hong Kong — AS202831 PACKETLOSS — 7,301 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-150.241.69.31/32 # Netherlands — AS210644 AEZA-AS — 8,177 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-48.102.204.126/32 # Germany — AS219337 PLAY2GO — 9,618 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-48.102.204.115/32 # Germany — AS219337 PLAY2GO — 9,269 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+93.88.206.17/32 # Poland — AS202831 PACKETLOSS — 3,837 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.77.104.196/32 # Hong Kong — AS202831 PACKETLOSS — 7,318 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+150.241.69.31/32 # Netherlands — AS210644 AEZA-AS — 8,196 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+48.102.204.126/32 # Germany — AS219337 PLAY2GO — 9,640 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+48.102.204.115/32 # Germany — AS219337 PLAY2GO — 9,290 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 138.59.207.111/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 102 hits — src:aad98d6c-0934-49fb-a54d-35092dd5a707
 138.59.207.112/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 234 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
 138.59.207.214/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 102 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
@@ -1419,26 +1419,26 @@
 173.249.254.204/32 # United States — AS11878 TZULO — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.234.119.55/32 # United States — AS11878 TZULO — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.94.145.185/32 # United States — AS207043 DEDIK-IO — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
-147.90.219.119/32 # United States — AS210558 services-1337-gmbh — 2,768 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-147.90.219.129/32 # United States — AS210558 services-1337-gmbh — 2,591 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-147.90.219.123/32 # United States — AS210558 services-1337-gmbh — 2,722 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-147.90.219.116/32 # United States — AS210558 services-1337-gmbh — 2,832 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
-147.90.219.128/32 # United States — AS210558 services-1337-gmbh — 2,846 hits — src:aad98d6c-0934-49fb-a54d-35092dd5a707
-147.90.219.130/32 # United States — AS210558 services-1337-gmbh — 3,169 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
-147.90.219.132/32 # United States — AS210558 services-1337-gmbh — 2,784 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
-147.90.219.121/32 # United States — AS210558 services-1337-gmbh — 3,023 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
-147.90.219.131/32 # United States — AS210558 services-1337-gmbh — 3,300 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.117/32 # United States — AS210558 services-1337-gmbh — 3,160 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.118/32 # United States — AS210558 services-1337-gmbh — 3,292 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.126/32 # United States — AS210558 services-1337-gmbh — 3,212 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.124/32 # United States — AS210558 services-1337-gmbh — 2,963 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.113/32 # United States — AS210558 services-1337-gmbh — 2,990 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.122/32 # United States — AS210558 services-1337-gmbh — 3,235 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.120/32 # United States — AS210558 services-1337-gmbh — 2,910 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.115/32 # United States — AS210558 services-1337-gmbh — 3,093 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.114/32 # United States — AS210558 services-1337-gmbh — 2,730 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-147.90.219.125/32 # United States — AS210558 services-1337-gmbh — 3,449 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-147.90.219.127/32 # United States — AS210558 services-1337-gmbh — 6,057 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+147.90.219.119/32 # United States — AS210558 services-1337-gmbh — 2,781 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+147.90.219.129/32 # United States — AS210558 services-1337-gmbh — 2,604 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+147.90.219.123/32 # United States — AS210558 services-1337-gmbh — 2,735 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+147.90.219.116/32 # United States — AS210558 services-1337-gmbh — 2,846 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
+147.90.219.128/32 # United States — AS210558 services-1337-gmbh — 2,859 hits — src:aad98d6c-0934-49fb-a54d-35092dd5a707
+147.90.219.130/32 # United States — AS210558 services-1337-gmbh — 3,185 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
+147.90.219.132/32 # United States — AS210558 services-1337-gmbh — 2,798 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
+147.90.219.121/32 # United States — AS210558 services-1337-gmbh — 3,037 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
+147.90.219.131/32 # United States — AS210558 services-1337-gmbh — 3,316 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.117/32 # United States — AS210558 services-1337-gmbh — 3,175 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.118/32 # United States — AS210558 services-1337-gmbh — 3,308 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.126/32 # United States — AS210558 services-1337-gmbh — 3,228 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.124/32 # United States — AS210558 services-1337-gmbh — 2,977 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.113/32 # United States — AS210558 services-1337-gmbh — 3,005 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.122/32 # United States — AS210558 services-1337-gmbh — 3,250 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.120/32 # United States — AS210558 services-1337-gmbh — 2,924 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.115/32 # United States — AS210558 services-1337-gmbh — 3,108 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.114/32 # United States — AS210558 services-1337-gmbh — 2,743 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
+147.90.219.125/32 # United States — AS210558 services-1337-gmbh — 3,465 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+147.90.219.127/32 # United States — AS210558 services-1337-gmbh — 6,085 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 200.203.2.190/32 # United States — AS213541 ws-telecom-sdn — 39 hits — src:b1733639-7dbb-4311-98e7-f74e54bb3a73
 200.203.2.63/32 # United States — AS213541 ws-telecom-sdn — 36 hits — src:b1733639-7dbb-4311-98e7-f74e54bb3a73
 178.171.7.62/32 # United States — AS213541 ws-telecom-sdn — 36 hits — src:b1733639-7dbb-4311-98e7-f74e54bb3a73
