@@ -1,5 +1,5 @@
 # EDL: bad_ips_world  (type: ip)
-# Generated: 2026-12-14 13:33:04 UTC  by Stratacoli 2.67.0
+# Generated: 2026-12-14 14:03:12 UTC  by Stratacoli 2.67.0
 # Entries: 15165
 # src:<id> tags are app-internal provenance refs — they map to the feeding source inside the app only
 #
@@ -170,13 +170,13 @@
 176.119.150.109/32 # Germany — AS43357 OWL — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 134.49.92.106/32 # The Netherlands — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 23.167.56.195/32 # United States — AS1030 DOMAIN — 24 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-5.255.99.93/32 # The Netherlands — AS60404 Liteserver — 15 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-184.174.96.150/32 # United States — AS16276 OVH — 15 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-38.134.148.218/32 # United States — AS174 COGENT-174 — 15 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-37.230.62.67/32 # United Kingdom — AS396356 LATITUDE-SH — 15 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+5.255.99.93/32 # The Netherlands — AS60404 Liteserver — 18 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+184.174.96.150/32 # United States — AS16276 OVH — 18 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+38.134.148.218/32 # United States — AS174 COGENT-174 — 18 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+37.230.62.67/32 # United Kingdom — AS396356 LATITUDE-SH — 18 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 200.0.60.144/32 # United States — AS263821 Soluciones Favorables — 3 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 168.0.215.24/32 # United States — AS52393 Corporacion Dana S.A. — 4 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
-83.147.19.213/32 # United Kingdom — AS215311 REGXA-CLOUD — 18 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+83.147.19.213/32 # United Kingdom — AS215311 REGXA-CLOUD — 21 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 208.86.27.138/32 # United States — AS33368 FXISP — 6 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 200.0.60.79/32 # United States — AS263821 Soluciones Favorables — 6 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 208.86.27.24/32 # United States — AS33368 FXISP — 9 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
@@ -344,18 +344,18 @@
 95.164.108.166/32 # United States — AS53856 NJIX — 155 hits — src:997102ef-1be1-449b-98be-b4f8acba8496
 95.164.111.18/32 # United States — AS53856 NJIX — 260 hits — src:997102ef-1be1-449b-98be-b4f8acba8496
 186.65.117.242/32 # United States — AS263740 Corporacion Laceibanetsociety — 115 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-31.57.24.189/32 # The Netherlands — AS56971 AS56971 — 66 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-31.57.24.209/32 # The Netherlands — AS56971 AS56971 — 66 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-198.44.29.226/32 # United States — AS36352 AS-COLOCROSSING — 66 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-96.62.217.36/32 # United States — AS62164 HEYMMAN-2 — 66 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-96.62.217.6/32 # United States — AS62164 HEYMMAN-2 — 66 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-96.62.217.67/32 # United States — AS62164 HEYMMAN-2 — 132 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+31.57.24.189/32 # The Netherlands — AS56971 AS56971 — 69 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+31.57.24.209/32 # The Netherlands — AS56971 AS56971 — 69 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+198.44.29.226/32 # United States — AS36352 AS-COLOCROSSING — 69 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+96.62.217.36/32 # United States — AS62164 HEYMMAN-2 — 69 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+96.62.217.6/32 # United States — AS62164 HEYMMAN-2 — 69 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+96.62.217.67/32 # United States — AS62164 HEYMMAN-2 — 138 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 95.164.110.188/32 # United States — AS53856 NJIX — 228 hits — src:997102ef-1be1-449b-98be-b4f8acba8496
 173.249.253.202/32 # United States — AS11878 TZULO — 113 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 95.164.111.222/32 # United States — AS53856 NJIX — 262 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 186.65.114.43/32 # United States — AS263740 Corporacion Laceibanetsociety — 282 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 186.65.115.66/32 # United States — AS263740 Corporacion Laceibanetsociety — 221 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-89.39.66.246/32 # Saint Kitts and Nevis — AS218810 DATASPACE-ASN — 2,028 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+89.39.66.246/32 # Saint Kitts and Nevis — AS218810 DATASPACE-ASN — 2,035 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 186.65.115.142/32 # United States — AS263740 Corporacion Laceibanetsociety — 190 hits — src:997102ef-1be1-449b-98be-b4f8acba8496
 41.218.84.136/32 # Zambia — AS33763 Paratus — 75 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 116.203.108.52/32 # Germany — AS24940 HETZNER-AS — 75 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
@@ -364,7 +364,7 @@
 69.116.207.110/32 # United States — AS6128 CABLE-NET-1 — 75 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 72.215.46.167/32 # United States — AS22773 ASN-CXA-ALL-CCI-22773-RDC — 75 hits — src:53603bf2-5f64-490a-bfd1-b8aaf9e2875f
 109.238.140.87/32 # Sweden — AS50821 ASHPDC — 78 hits — src:49fe5de8-37c1-4a80-b8f7-15e793aea738
-94.26.0.20/32 # Germany — AS135388 RPL-HK — 48,860 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+94.26.0.20/32 # Germany — AS135388 RPL-HK — 48,996 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 178.171.5.231/32 # United States — AS213541 ws-telecom-sdn — 116 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 200.203.1.45/32 # United States — AS213541 ws-telecom-sdn — 90 hits — src:b1733639-7dbb-4311-98e7-f74e54bb3a73
 200.203.6.185/32 # United States — AS213541 ws-telecom-sdn — 69 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
@@ -866,7 +866,7 @@
 23.236.181.117/32 # United States — AS36352 AS-COLOCROSSING — 96 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 193.42.38.77/32 # United States — AS202015 HZ-US-AS — 111 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 5.255.117.219/32 # The Netherlands — AS60404 Liteserver — 93 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-150.129.9.209/32 # The Netherlands — AS60404 Liteserver — 153 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+150.129.9.209/32 # The Netherlands — AS60404 Liteserver — 156 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 138.59.206.245/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 126 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 138.59.206.192/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 249 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 181.177.103.204/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 126 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
@@ -925,11 +925,11 @@
 138.59.205.215/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 48 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 181.177.85.197/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 147 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 138.59.207.196/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 110 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-93.88.206.17/32 # Poland — AS202831 PACKETLOSS — 4,726 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-31.77.104.196/32 # Hong Kong — AS202831 PACKETLOSS — 9,001 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-150.241.69.31/32 # Netherlands — AS210644 AEZA-AS — 10,071 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-48.102.204.126/32 # Germany — AS219337 PLAY2GO — 11,856 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-48.102.204.115/32 # Germany — AS219337 PLAY2GO — 11,423 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+93.88.206.17/32 # Poland — AS202831 PACKETLOSS — 4,757 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.77.104.196/32 # Hong Kong — AS202831 PACKETLOSS — 9,049 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+150.241.69.31/32 # Netherlands — AS210644 AEZA-AS — 10,126 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+48.102.204.126/32 # Germany — AS219337 PLAY2GO — 11,920 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+48.102.204.115/32 # Germany — AS219337 PLAY2GO — 11,486 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 138.59.207.111/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 126 hits — src:aad98d6c-0934-49fb-a54d-35092dd5a707
 138.59.207.112/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 293 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
 138.59.207.214/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 126 hits — src:25870428-1ea8-4570-a4e9-8ab18a6cd3ae
@@ -956,7 +956,7 @@
 138.59.207.141/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 24 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 181.177.103.37/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 40 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 50.114.167.190/32 # United States — AS212238 CDNEXT — 102 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-216.252.238.108/32 # The Netherlands — AS40676 AS40676 — 202 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+216.252.238.108/32 # The Netherlands — AS40676 AS40676 — 206 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 138.59.206.148/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 159 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 138.59.204.201/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 129 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 170.244.95.41/32 # United States — AS394474 WHITELABELCOLO393 — 129 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
@@ -1063,9 +1063,9 @@
 181.177.85.103/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 45 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 181.177.86.138/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 96 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 38.134.148.250/32 # United States — AS174 COGENT-174 — 117 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-5.255.106.124/32 # The Netherlands — AS60404 Liteserver — 129 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+5.255.106.124/32 # The Netherlands — AS60404 Liteserver — 132 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 23.236.181.114/32 # United States — AS36352 AS-COLOCROSSING — 99 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-23.236.181.105/32 # United States — AS36352 AS-COLOCROSSING — 163 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+23.236.181.105/32 # United States — AS36352 AS-COLOCROSSING — 166 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 138.59.207.97/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 132 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 138.59.206.60/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 132 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 138.59.207.37/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 132 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
@@ -1187,10 +1187,10 @@
 181.177.85.59/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 48 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 191.102.176.148/32 # United States — AS394474 WHITELABELCOLO393 — 48 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 181.177.89.112/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 201 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
-82.22.132.135/32 # France — AS57043 HOSTKEY-AS — 164 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+82.22.132.135/32 # France — AS57043 HOSTKEY-AS — 167 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 82.47.130.112/32 # Germany — AS57043 HOSTKEY-AS — 105 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 50.114.167.236/32 # United States — AS212238 CDNEXT — 123 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-5.255.118.185/32 # The Netherlands — AS60404 Liteserver — 176 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+5.255.118.185/32 # The Netherlands — AS60404 Liteserver — 179 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 181.177.85.227/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 168 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 138.59.206.213/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 135 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 138.59.206.240/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 135 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
@@ -1286,10 +1286,10 @@
 181.177.103.200/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 48 hits — src:16c4602a-65a5-4cc2-afd1-a7f2c8ee1a9d
 82.47.130.74/32 # Germany — AS57043 HOSTKEY-AS — 105 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 5.255.102.235/32 # The Netherlands — AS60404 Liteserver — 120 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-82.22.132.193/32 # France — AS57043 HOSTKEY-AS — 135 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+82.22.132.193/32 # France — AS57043 HOSTKEY-AS — 138 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 193.111.208.85/32 # United States — AS202015 HZ-US-AS — 163 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-84.200.193.146/32 # Germany — AS214036 ULTAHOST-AS — 171 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-5.255.98.153/32 # The Netherlands — AS60404 Liteserver — 215 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+84.200.193.146/32 # Germany — AS214036 ULTAHOST-AS — 174 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+5.255.98.153/32 # The Netherlands — AS60404 Liteserver — 218 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 200.10.40.20/32 # United States — AS264850 TODAS LAS REDES SA — 138 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 138.59.205.231/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 138 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 170.244.95.73/32 # United States — AS394474 WHITELABELCOLO393 — 138 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
@@ -1375,9 +1375,9 @@
 98.142.240.173/32 # United States — AS202015 HZ-US-AS — 166 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 5.255.117.193/32 # The Netherlands — AS60404 Liteserver — 138 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 103.251.167.126/32 # The Netherlands — AS60404 Liteserver — 108 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-82.47.145.201/32 # Germany — AS57043 HOSTKEY-AS — 138 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+82.47.145.201/32 # Germany — AS57043 HOSTKEY-AS — 141 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 82.22.132.190/32 # France — AS57043 HOSTKEY-AS — 126 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-191.101.210.13/32 # France — AS57043 HOSTKEY-AS — 265 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+191.101.210.13/32 # France — AS57043 HOSTKEY-AS — 270 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 170.244.95.207/32 # United States — AS394474 WHITELABELCOLO393 — 141 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 170.244.95.228/32 # United States — AS394474 WHITELABELCOLO393 — 141 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 138.219.120.194/32 # United States — AS263821 Soluciones Favorables — 141 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
@@ -1422,8 +1422,8 @@
 5.255.120.129/32 # The Netherlands — AS60404 Liteserver — 108 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 5.255.123.29/32 # The Netherlands — AS60404 Liteserver — 108 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 64.204.80.9/32 # United States — AS398256 AS-ULTAHOST — 168 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-89.117.109.137/32 # United Kingdom — AS212238 CDNEXT — 188 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
-5.255.121.175/32 # The Netherlands — AS60404 Liteserver — 221 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+89.117.109.137/32 # United Kingdom — AS212238 CDNEXT — 191 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
+5.255.121.175/32 # The Netherlands — AS60404 Liteserver — 224 hits — src:a600439d-a397-45a6-8b6a-3f85c3d0e3a8
 186.179.63.123/32 # United States — AS52393 Corporacion Dana S.A. — 144 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 104.238.31.22/32 # The Netherlands — AS216253 Interhive-AS — 3 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 123.100.141.182/32 # Australia — AS135060 TELAIRPTYLTD-AS-AP — 3 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
