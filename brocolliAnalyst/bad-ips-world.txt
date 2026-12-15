@@ -1,8 +1,17 @@
 # EDL: bad_ips_world  (type: ip)
-# Generated: 2026-12-15 18:48:06 UTC  by Stratacoli 2.67.0
-# Entries: 15288
+# Generated: 2026-12-15 19:18:17 UTC  by Stratacoli 2.67.0
+# Entries: 15297
 # src:<id> tags are app-internal provenance refs — they map to the feeding source inside the app only
 #
+23.234.116.97/32 # United States — AS11878 TZULO — 4 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.110.185/32 # United States — AS11878 TZULO — 4 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+146.70.187.84/32 # United States — AS9009 M247 — 4 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.72.82/32 # United States — AS11878 TZULO — 4 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.118.164/32 # United States — AS11878 TZULO — 4 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+176.119.150.196/32 # Germany — AS43357 OWL — 6 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.113.212/32 # United States — AS11878 TZULO — 6 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+146.70.166.221/32 # United States — AS9009 M247 — 6 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.90.149/32 # United States — AS11878 TZULO — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 138.59.207.57/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 3 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 85.4.200.185/32 # Switzerland — AS3303 SWISSCOM — 3 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 81.13.174.155/32 # Switzerland — AS15547 NETPLUS — 3 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
@@ -14,23 +23,23 @@
 146.70.165.136/32 # United States — AS9009 M247 — 20 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.234.75.59/32 # United States — AS11878 TZULO — 20 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 169.150.211.197/32 # Germany — AS212238 CDNEXT — 24 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
-193.32.248.250/32 # Germany — AS39351 ESAB-AS — 24 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
+193.32.248.250/32 # Germany — AS39351 ESAB-AS — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.234.91.244/32 # United States — AS11878 TZULO — 26 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
-134.49.92.234/32 # The Netherlands — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
+134.49.92.234/32 # The Netherlands — 34 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.234.96.170/32 # United States — AS11878 TZULO — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
-23.234.114.100/32 # United States — AS11878 TZULO — 32 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
-23.234.97.54/32 # United States — AS11878 TZULO — 4 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-45.66.219.48/32 # United Kingdom — AS43357 OWL — 4 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.90.166/32 # United States — AS11878 TZULO — 4 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.167.40.201/32 # United States — AS1030 DOMAIN — 4 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.168.216.38/32 # United States — AS399935 HAYASHIMO — 4 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-185.195.232.181/32 # United Kingdom — AS39351 ESAB-AS — 28 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-142.249.242.103/32 # United States — AS17243 BYTENODE-AS — 34 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-134.49.92.192/32 # The Netherlands — 6 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-194.36.27.180/32 # Netherlands — AS43357 OWL — 34 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.162.40.217/32 # United States — AS400882 AS-CYBER-DATA — 6 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-135.136.19.84/32 # Germany — AS9009 M247 — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-146.70.172.193/32 # United States — AS9009 M247 — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.114.100/32 # United States — AS11878 TZULO — 36 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
+23.234.97.54/32 # United States — AS11878 TZULO — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+45.66.219.48/32 # United Kingdom — AS43357 OWL — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.90.166/32 # United States — AS11878 TZULO — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.167.40.201/32 # United States — AS1030 DOMAIN — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.168.216.38/32 # United States — AS399935 HAYASHIMO — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+185.195.232.181/32 # United Kingdom — AS39351 ESAB-AS — 34 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+142.249.242.103/32 # United States — AS17243 BYTENODE-AS — 38 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+134.49.92.192/32 # The Netherlands — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+194.36.27.180/32 # Netherlands — AS43357 OWL — 40 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.162.40.217/32 # United States — AS400882 AS-CYBER-DATA — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+135.136.19.84/32 # Germany — AS9009 M247 — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+146.70.172.193/32 # United States — AS9009 M247 — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 138.59.206.144/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 6 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 138.59.206.84/32 # United States — AS263735 SOCIEDAD BUENA HOSTING, S.A. — 6 hits — src:570ad4da-34ef-44ed-8a42-04f7d75301ca
 82.235.255.201/32 # France — AS12322 PROXAD — 3 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
@@ -45,17 +54,17 @@
 80.66.197.127/32 # Germany — AS43357 OWL — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 85.203.54.111/32 # United States — AS32727 SB — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.165.232.162/32 # United States — AS1030 DOMAIN — 28 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
-23.234.101.123/32 # United States — AS11878 TZULO — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-146.70.165.85/32 # United States — AS9009 M247 — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.116.206/32 # United States — AS11878 TZULO — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.88.124/32 # United States — AS11878 TZULO — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.83.203/32 # United States — AS11878 TZULO — 8 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.102.206/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.94.251/32 # United States — AS11878 TZULO — 20 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.101.123/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+146.70.165.85/32 # United States — AS9009 M247 — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.116.206/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.88.124/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.83.203/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.102.206/32 # United States — AS11878 TZULO — 18 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.94.251/32 # United States — AS11878 TZULO — 30 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 135.136.19.64/32 # Germany — AS9009 M247 — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-23.234.106.118/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-176.119.150.146/32 # Germany — AS43357 OWL — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-169.150.203.23/32 # United States — AS212238 CDNEXT — 22 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+23.234.106.118/32 # United States — AS11878 TZULO — 15 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+176.119.150.146/32 # Germany — AS43357 OWL — 16 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
+169.150.203.23/32 # United States — AS212238 CDNEXT — 26 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 23.234.88.100/32 # United States — AS11878 TZULO — 6 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 45.66.219.149/32 # United Kingdom — AS43357 OWL — 10 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 23.166.8.109/32 # United States — AS1030 DOMAIN — 26 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
@@ -82,25 +91,25 @@
 23.234.107.49/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 23.234.95.149/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
 68.235.46.69/32 # United States — AS11878 TZULO — 12 hits — src:c2768dd1-b208-4a59-bfba-097389f26f76
-31.57.157.222/32 # Latvia — AS56971 AS56971 — 2,782 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-95.182.82.218/32 # France — AS211273 csoft — 2,421 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-31.57.157.181/32 # Latvia — AS56971 AS56971 — 2,576 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-31.57.157.180/32 # Latvia — AS56971 AS56971 — 2,753 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-31.57.157.10/32 # Latvia — AS56971 AS56971 — 2,639 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-31.57.157.123/32 # Latvia — AS56971 AS56971 — 2,704 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-31.57.157.41/32 # Latvia — AS56971 AS56971 — 2,850 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-95.182.82.69/32 # France — AS211273 csoft — 2,647 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-31.57.157.247/32 # Latvia — AS56971 AS56971 — 2,817 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-31.57.157.125/32 # Latvia — AS56971 AS56971 — 2,728 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-213.177.179.165/32 # The Netherlands — AS208137 FPS12 — 2,549 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-213.177.179.168/32 # The Netherlands — AS208137 FPS12 — 2,492 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-213.177.179.163/32 # The Netherlands — AS208137 FPS12 — 3,076 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-31.57.157.30/32 # Latvia — AS56971 AS56971 — 2,928 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-213.177.179.164/32 # The Netherlands — AS208137 FPS12 — 2,572 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-213.177.179.162/32 # The Netherlands — AS208137 FPS12 — 2,654 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-213.177.179.166/32 # The Netherlands — AS208137 FPS12 — 4,479 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-213.177.179.167/32 # The Netherlands — AS208137 FPS12 — 4,491 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
-213.177.179.161/32 # The Netherlands — AS208137 FPS12 — 4,691 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.57.157.222/32 # Latvia — AS56971 AS56971 — 3,019 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+95.182.82.218/32 # France — AS211273 csoft — 2,626 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.57.157.181/32 # Latvia — AS56971 AS56971 — 2,763 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.57.157.180/32 # Latvia — AS56971 AS56971 — 2,985 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.57.157.10/32 # Latvia — AS56971 AS56971 — 2,869 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.57.157.123/32 # Latvia — AS56971 AS56971 — 2,941 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.57.157.41/32 # Latvia — AS56971 AS56971 — 3,090 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+95.182.82.69/32 # France — AS211273 csoft — 2,870 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.57.157.247/32 # Latvia — AS56971 AS56971 — 3,054 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.57.157.125/32 # Latvia — AS56971 AS56971 — 2,958 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+213.177.179.165/32 # The Netherlands — AS208137 FPS12 — 2,783 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+213.177.179.168/32 # The Netherlands — AS208137 FPS12 — 2,721 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+213.177.179.163/32 # The Netherlands — AS208137 FPS12 — 3,365 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+31.57.157.30/32 # Latvia — AS56971 AS56971 — 3,180 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+213.177.179.164/32 # The Netherlands — AS208137 FPS12 — 2,807 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+213.177.179.162/32 # The Netherlands — AS208137 FPS12 — 2,896 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+213.177.179.166/32 # The Netherlands — AS208137 FPS12 — 4,894 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+213.177.179.167/32 # The Netherlands — AS208137 FPS12 — 4,905 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
+213.177.179.161/32 # The Netherlands — AS208137 FPS12 — 5,123 hits — src:16931cde-84da-41b4-b34c-1766a6734bcd
 46.126.165.77/32 # Switzerland — AS6730 SUNRISE — 3 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 146.70.187.120/32 # United States — AS9009 M247 — 12 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
 37.19.221.149/32 # United States — AS212238 CDNEXT — 24 hits — src:9af6c210-f4ef-469a-809f-98ff97124a7e
