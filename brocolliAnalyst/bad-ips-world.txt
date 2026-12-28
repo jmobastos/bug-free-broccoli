@@ -1,8 +1,13 @@
 # EDL: bad_ips_world  (type: ip)
-# Generated: 2026-12-28 11:21:18 UTC  by Stratacoli 2.67.0
-# Entries: 15664
+# Generated: 2026-12-28 11:51:08 UTC  by Stratacoli 2.67.0
+# Entries: 15669
 # src:<id> tags are app-internal provenance refs — they map to the feeding source inside the app only
 #
+194.50.235.37/32 # United Kingdom — AS25369 BANDWIDTH-AS — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
+145.131.3.101/32 # The Netherlands — AS48635 CLDIN-NL — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
+166.62.100.171/32 # United States — AS398101 GO-DADDY-COM-LLC — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
+166.62.125.71/32 # United States — AS398101 GO-DADDY-COM-LLC — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
+91.92.47.16/32 # The Netherlands — AS197170 TECHTIES-AS — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
 152.233.51.28/32 # Germany — AS212238 CDNEXT — 4 hits — src:43780e93-e50d-42c6-b955-bfea6de76ee8
 136.176.239.191/32 # The Netherlands — 4 hits — src:aad98d6c-0934-49fb-a54d-35092dd5a707
 147.78.240.122/32 # Germany — AS43357 OWL — 4 hits — src:aad98d6c-0934-49fb-a54d-35092dd5a707
