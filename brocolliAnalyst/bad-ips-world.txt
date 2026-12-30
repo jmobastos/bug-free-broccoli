@@ -1,8 +1,10 @@
 # EDL: bad_ips_world  (type: ip)
-# Generated: 2026-12-30 11:18:10 UTC  by Stratacoli 2.67.0
-# Entries: 15673
+# Generated: 2026-12-30 11:44:35 UTC  by Stratacoli 2.67.0
+# Entries: 15675
 # src:<id> tags are app-internal provenance refs — they map to the feeding source inside the app only
 #
+104.238.86.144/32 # United States — AS398101 GO-DADDY-COM-LLC — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
+62.141.36.23/32 # Germany — AS24961 MYLOC-AS — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
 195.231.34.77/32 # Italy — AS31034 ARUBA-ASN — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
 194.233.65.196/32 # Singapore — AS141995 CAPL-AS-AP — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
 5.175.16.196/32 # France — AS8972 GD-EMEA-DC-SXB1 — 1 hit — src:d8ac1453-0d52-48ed-94af-2034fcf55083
